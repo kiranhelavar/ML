@@ -1,0 +1,24 @@
+when to use decision tree ?
+-less samples
+-non linear data
+-mixed column type(numerical and categorical)
+
+when not use decision tree ?
+-more samples
+-more complex
+
+advantages of decision tree ?
+-scaling techniques are not required
+-handles non linear data
+
+disadvantage of decision tree?
+-becomes overfit most of the scenarios (memorizes train data pattern)
+
+what if decision tree fails to capture the patterns?
+solution - ensemble methods or hyperparameter tuning technique
+1) bagging
+2) boosting
+
+if decision tree becomes overfit(high variance) then we use bagging technique to reduse the variance.
+
+if decision tree becomes underfit(high bias) then we use boosting technique to reduse the bias.
