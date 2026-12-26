@@ -1,5 +1,5 @@
 What is clustering ?
-   - It is an Unsupervised learning technique and goups the similar patterns.
+   - It is an Unsupervised learning technique and groups the similar patterns.
     Example: 
     Customer-Segmentation
     Recommendation system
